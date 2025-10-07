@@ -1,0 +1,86 @@
+# =========================================================================
+# General Purpose .gitignore for the Axolome Website Project
+#
+# This file tells Git which files and folders to intentionally ignore.
+# It's configured for common operating systems and a wide range of IDEs.
+# =========================================================================
+
+
+# =========================================================================
+# IDE & Editor Specific Configuration
+# =========================================================================
+
+# JetBrains IDEs (PHPStorm, WebStorm, etc.)
+.idea/
+*.iml
+shelf/
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Dreamweaver
+_notes/
+.dwsync
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+
+# =========================================================================
+# Operating System Files
+# =========================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Trashes
+._*
+.Spotlight-V100
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+
+# =========================================================================
+# Deployment & Hosting
+# =========================================================================
+
+# Ignore the Firebase CLI's local cache and user data
+.firebase/
+
+
+# =========================================================================
+# General Development Files
+# =========================================================================
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Although not used yet, it's good practice to ignore dependency folders
+# in case you add a package manager later (e.g., for Sass).
+# node_modules/
+# vendor/
